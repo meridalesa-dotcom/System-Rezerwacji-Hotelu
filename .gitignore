@@ -1,0 +1,5 @@
+hotel_data.csv
+*.obj
+*.exe
+*.pdb
+.vs/
